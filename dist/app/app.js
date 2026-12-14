@@ -5,5 +5,10 @@ app.use(morgan("dev"));
 app.get("/", (req, res) => {
     res.status(200).json("hello world");
 });
+app.get("/api/health", (req, res) => {
+    res.status(200).json({
+        status: "ok"
+    });
+});
 export default app;
 //# sourceMappingURL=app.js.map
